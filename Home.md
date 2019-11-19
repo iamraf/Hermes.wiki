@@ -14,3 +14,7 @@
 ### [Day 4](https://github.com/h01d/Hermes/tree/master/Meetings/Day%204)
 * [Meeting recap](https://github.com/h01d/Hermes/blob/master/Meetings/Day%204/README.md)
 * [Functional Requirements](https://github.com/h01d/Hermes/tree/master/Meetings/Day%204/Functional%20Requirements)
+
+### [Day 5](https://github.com/h01d/Hermes/tree/master/Meetings/Day%205)
+* [Meeting recap](https://github.com/h01d/Hermes/blob/master/Meetings/Day%205/Readme.md)
+
