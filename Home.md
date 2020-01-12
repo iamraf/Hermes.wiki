@@ -6,3 +6,4 @@
 * [Database Diagram](https://drive.google.com/file/d/15_4pirD8-TCw1Gyglr_FkX2WIEn0AGvv/view?usp=sharing)
 * [Database Diagram pdf](https://drive.google.com/file/d/1rOpzkvRuzzC5b5T3gSu-rP-PHxombCSH/view?usp=sharing)
 * [Database Diagram old](https://app.quickdatabasediagrams.com/#/d/uHDgMi)
+* [Business Model](https://drive.google.com/file/d/1PEJ8twu1_e9XahwF8TCIdugEIyF5z5Vh/view?usp=sharing)
